@@ -1,4 +1,4 @@
-package de.daveos.berufsschule.LF7;
+package de.davidoster.berufsschule.lf7;
 
 import java.io.BufferedReader;
 import java.io.FileReader;
